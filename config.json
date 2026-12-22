@@ -1,23 +1,26 @@
 {
   "socket": {
-    "zeromqIp": "127.0.0.1",
-    "zeromqPort": "9996"
+    "zeromqIp": "",
+    "zeromqPort": "",
+    "relayPort": ,
+    "relayIp": "",
+    "relay": ,
+    "delayRelay": 2000
   },
-  "manufacturer": "TANITA DC13C",
   "port": {
-    "path": "COM11",
-    "baudRate": 9600,
-    "vid": "0403",
-    "pid": "6001"
+    "path": "COM",
+    "baudRate": 9600
   },
 
-  "timeoutStepOn": 20000,
-  "timeout": 120000,
+  "timeoutStepOn": 30000,
+  "timeoutSerialPort": 5000,
+  "timeout": 45000,
+  "timeoutImpedance": 15000,
 
   "log": {
     "console": true,
-    "logDir": "C:\\log",
-    "logName": "tanitadc13cjs",
+    "logDir": "directory of the log file",
+    "logName": "log file name",
     "level": "DEBUG",
     "_level": "{ DEBUG: 0, INFO: 1, WARN: 2, ERROR: 3 }"
   }
