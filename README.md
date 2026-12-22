@@ -28,8 +28,8 @@ lib/
 
 ## Important Notes
 
-### 1. `debug.log`
-It will create a `debug.log` file in the directory spicified in the config.  
+### 1. `Log file`
+It will create a `logName.log` file in the directory spicified in the config.  
 It will automatically populate with debug logs during runtime.
 
 ## Test Application Requirement
@@ -66,7 +66,7 @@ You are free to implement this test project however you prefer, depending on you
 ## Summary
 
 ✔ Follow the exact folder structure  
-✔ Add the path for the `debug.log` file  
+✔ Add the path for the `logName.log` file  
 ✔ Implement a ZeroMQ test app that sends:
 - `measureStart`
 - `measureBW`
