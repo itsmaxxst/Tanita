@@ -32,6 +32,13 @@ lib/
 It will create a `logName.log` file in the directory spicified in the config.  
 It will automatically populate with debug logs during runtime.
 
+### 2. `Relays management`
+Populate the `config.json` file with the correct information for the ds378 relays that control the device power.
+      "relayPort": the port of the relay address,
+      "relayIp": the relays ip,
+      "relay": the specific relay (integer),
+
+
 ## Test Application Requirement
 
 You must create a **test application** based on this project.
